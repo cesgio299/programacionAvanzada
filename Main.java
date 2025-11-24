@@ -4,6 +4,8 @@ public class Main {
 		System.out.println("**********  Aqui comiensa el llamado de la clase persona  **********");
 
 		Persona personas = new Persona("Franchesco", 20, "Hombre");
+		personas.cuenta();
+		personas.ahorro();
 		personas.datos();
 		personas.habitos();
 		personas.estilo();

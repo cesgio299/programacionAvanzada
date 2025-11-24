@@ -1,10 +1,11 @@
-public class Persona {
+public class Persona extends Fondo{
     String nombre;
 	int edad;
 	String generoTipo;
 
 	// metodo constructor
 	Persona(String nombre, int edad, String genero){
+		super(200000);
 		this.nombre = nombre;
 		this.edad = edad;
 		generoTipo = genero;
