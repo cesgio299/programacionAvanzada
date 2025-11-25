@@ -24,7 +24,7 @@ jobs:
       run: find . -name "*.class" -type f -delete
       
     - name: Compile Java
-      run: javac Main.java Carro.java Casa.java Familia.java Persona.java Trabajo.java
+      run: javac Main.java Carro.java Casa.java Cuota.java Familia.java Fondo.java Persona.java Prestamo.java Trabajo.java
 
     - name: Run Main
       run: java Main
