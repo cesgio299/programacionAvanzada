@@ -19,4 +19,13 @@ public class Casa {
 	public void precio(){
 		System.out.println(" la casa tiene precio de 300000000 millones"); 
 	}
+
+	public void carro (){
+		System.out.println("**********  Aqui comiensa el llamado de la clase carro  **********");
+
+		Carro carro = new Carro();
+		carro.motor("prendido");
+		carro.llanta();
+		carro.marca();	
+	}
 }

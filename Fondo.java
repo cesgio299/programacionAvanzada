@@ -7,7 +7,7 @@ public class Fondo {
     }
 
     public void cuenta(){
-        System.out.println("tiene cuenta y ahorra  ");
+        System.out.println("es cliente del fondo  ");
     }
     
     public void ahorro() {

@@ -19,4 +19,14 @@ public class Familia {
 		System.out.println(""+nombre+" su mamá se llama Maria"); 
 		System.out.println(""+nombre+" su mamá se llama Ramiro"); 
 	}
+
+	public void casa(){
+		System.out.println("**********  Aqui comiensa el llamado de la clase casa  **********");
+
+		Casa casa = new Casa();
+		casa.direccion(3);
+		casa.estrato();
+		casa.precio();
+		casa.carro();
+	}
 }
