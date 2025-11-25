@@ -48,8 +48,20 @@ public class Persona extends Fondo implements Cuota{
 		System.out.println("la dirección de trabajo es:  "+direccion+"");
 	}
 
+	public void prestamos(){
+		Prestamo p1 = new vivienda();
+        p1.tienePrestamo();
+
+        Prestamo p2 = new vehiculo();
+        p2.tienePrestamo();
+
+        Prestamo p3 = new libre();
+        p3.tienePrestamo();
+	}
+
 	public void valorCuota(){
 		System.out.println("tengo una ahorro de 55555 pesos mensuales");
 	}
+
 	
 }

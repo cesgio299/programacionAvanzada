@@ -9,9 +9,10 @@ public class Main {
 		personas.datos();
 		personas.habitos();
 		personas.estilo();
-		personas.valorCuota();
 		personas.familia();
 		personas.trabajo();
+		personas.prestamos();
+		personas.valorCuota();
 	}
 }
 
